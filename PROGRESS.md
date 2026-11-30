@@ -14,13 +14,13 @@ This document tracks actual program counts and completion status across each mod
 | Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
 | Searching and Sorting | 9 | 0 | 0 | 0 | 0 | 9 |
 | Core Java | 0 | 0 | 0 | 0 | 0 | 0 |
-| Java Collections | 0 | 0 | 0 | 0 | 0 | 0 |
+| Java Collections | 0 | 0 | 11 | 0 | 0 | 11 |
 | File and System Programming | 0 | 0 | 0 | 0 | 0 | 0 |
 | Network Programming | 0 | 0 | 0 | 0 | 0 | 0 |
 | Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
 | Object-Oriented Design | 0 | 9 | 2 | 0 | 0 | 11 |
 | Design Patterns and LLD | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Overall Total** | **319** | **58** | **63** | **54** | **26** | **520** |
+| **Overall Total** | **319** | **58** | **74** | **54** | **26** | **531** |
 
 ---
 
@@ -28,10 +28,10 @@ This document tracks actual program counts and completion status across each mod
 
 - **Total C Programs**: 319
 - **Total C++ Programs**: 58
-- **Total Java Programs**: 63
+- **Total Java Programs**: 74
 - **Total JavaScript Programs**: 54
 - **Total Go Programs**: 26
-- **Overall Program Grand Total**: 520
+- **Overall Program Grand Total**: 531
 - **Curriculum Compartments**: 16 modules
 
 ### Counting Convention
@@ -40,4 +40,4 @@ This document tracks actual program counts and completion status across each mod
 - **Multi-File Exercises**: An exercise consisting of multiple source files (e.g., header, implementation, main driver, and test harness such as `01-logic-building/c/14-modular-addition/`) is counted as **1 program / exercise**, not as separate programs.
 - **Language Implementations**: If an exercise is implemented across multiple languages, each language implementation contributes 1 to its respective language column.
 - **Excluded Items**: Non-code files (`README.md`, `PROGRESS.md`, `ROADMAP.md`, `.gitkeep`), instruction files (`GEMINI.md`, `AGENTS.md`), build artifacts, binaries, and unorganized files in `daily-inbox/` are not counted toward the curriculum total.
-- **Last Verified Audit**: 2026-11-30
+- **Last Verified Audit**: 2026-12-01
