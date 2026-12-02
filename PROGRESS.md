@@ -5,21 +5,21 @@ This document tracks actual program counts and completion status across each mod
 | Compartment | C | C++ | Java | JavaScript | Go | Compartment Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Logic Building | 189 | 16 | 51 | 49 | 24 | 329 |
-| Arrays and Matrices | 47 | 2 | 6 | 4 | 0 | 59 |
-| Strings | 47 | 3 | 0 | 1 | 2 | 53 |
-| Bit Manipulation | 12 | 0 | 0 | 0 | 0 | 12 |
-| Memory Management | 14 | 4 | 4 | 0 | 0 | 22 |
-| Structures and Generic Programming | 1 | 24 | 0 | 0 | 0 | 25 |
-| Recursion | 0 | 0 | 0 | 0 | 0 | 0 |
-| Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | 0 |
-| Searching and Sorting | 9 | 0 | 0 | 0 | 0 | 9 |
-| Core Java | 0 | 0 | 4 | 0 | 0 | 4 |
-| Java Collections | 0 | 0 | 42 | 0 | 0 | 42 |
-| File and System Programming | 0 | 0 | 0 | 0 | 0 | 0 |
-| Network Programming | 0 | 0 | 0 | 0 | 0 | 0 |
-| Multithreading | 0 | 0 | 0 | 0 | 0 | 0 |
-| Object-Oriented Design | 0 | 9 | 2 | 0 | 0 | 11 |
-| Design Patterns and LLD | 0 | 0 | 0 | 0 | 0 | 0 |
+| Arrays and Matrices | 47 | 2 | 6 | 4 | - | 59 |
+| Strings | 47 | 3 | - | 1 | 2 | 53 |
+| Bit Manipulation | 12 | - | - | - | - | 12 |
+| Memory Management | 14 | 4 | 4 | - | - | 22 |
+| Structures and Generic Programming | 1 | 24 | - | - | - | 25 |
+| Recursion | - | - | - | - | - | - |
+| Data Structure Implementation | - | - | - | - | - | - |
+| Searching and Sorting | 9 | - | - | - | - | 9 |
+| Core Java | - | - | 4 | - | - | 4 |
+| Java Collections | - | - | 42 | - | - | 42 |
+| File and System Programming | - | - | - | - | - | - |
+| Network Programming | - | - | - | - | - | - |
+| Multithreading | - | - | - | - | - | - |
+| Object-Oriented Design | - | 9 | 2 | - | - | 11 |
+| Design Patterns and LLD | - | - | - | - | - | - |
 | **Overall Total** | **319** | **58** | **109** | **54** | **26** | **566** |
 
 ---
